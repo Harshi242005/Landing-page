@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />ss
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaGear — Next-Gen Workspace & Creator Tech Store</title>
+  <link href="./dist/output.css" rel="stylesheet" />
+</head>
+<body class="bg-[#030305] text-slate-100 antialiased selection:bg-fuchsia-500 selection:text-white relative">
+
+  <!-- ==================== FIXED RUNNING BACKGROUND LAYER ==================== -->
+  <div class="fixed inset-0 -z-10 running-cyber-grid overflow-hidden pointer-events-none">
+    <!-- Drifting Neon Orbs -->
+    <div class="running-orb-cyan absolute -top-24 -left-24 w-[28rem] h-[28rem] rounded-full bg-cyan-500/15 blur-3xl"></div>
+    <div class="running-orb-fuchsia absolute top-1/3 -right-24 w-[32rem] h-[32rem] rounded-full bg-fuchsia-600/15 blur-3xl"></div>
+    <div class="running-orb-cyan absolute bottom-0 left-1/3 w-[26rem] h-[26rem] rounded-full bg-indigo-600/15 blur-3xl"></div>
+  </div>
+
+  <!-- ==================== 1. PROMO TOP BAR ==================== -->
+  <div class="bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white text-xs font-semibold py-2 px-4 text-center tracking-wide">
+    ⚡ WINTER TECH DROP: Get 20% OFF + Free Express Delivery across India on orders above ₹4,999 • Code: <span class="underline font-extrabold">NOVA20</span>
+  </div>
+
+  <!-- ==================== 2. 4-COLUMN STICKY HEADER (No Floats) ==================== -->
+  <header class="sticky top-0 z-50 bg-black/75 backdrop-blur-xl border-b border-white/10">
+    <div class="fluid-container py-3.5 grid grid-cols-[auto_1fr_auto] lg:grid-cols-[auto_minmax(220px,320px)_1fr_auto] items-center gap-4 lg:gap-6">
+      
+      <!-- Col 1: Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 text-xl font-black tracking-tight text-white">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-tr from-cyan-400 via-blue-500 to-fuchsia-600 text-black grid place-items-center font-black shadow-lg shadow-cyan-500/30">N</span>
+        <span>Nova<span class="text-cyan-400">Gear</span></span>
+      </a>
+
+      <!-- Col 2: Search Input (Desktop) -->
+      <div class="hidden lg:block relative">
+        <input type="text" placeholder="Search mechanical keyboards, monitors, audio..."
+          class="w-full pl-9 pr-4 py-2 rounded-xl bg-white/5 border border-white/15 text-xs text-slate-200 placeholder-slate-400 focus:outline-none focus:border-cyan-400" />
+        <span class="absolute left-3 top-2 text-slate-400 text-xs">🔍</span>
+      </div>
+
+      <!-- Col 3: Navigation Links -->
+      <nav class="hidden lg:flex items-center justify-center gap-6 text-sm font-semibold text-slate-300">
+        <a href="#categories" class="hover:text-cyan-400 transition">Categories</a>
+        <a href="#trending" class="hover:text-cyan-400 transition">Trending Gear</a>
+        <a href="#flash-deals" class="hover:text-cyan-400 transition">Flash Deals</a>
+        <a href="#setup-bento" class="hover:text-cyan-400 transition">Desk Setups</a>
+        <a href="#reviews" class="hover:text-cyan-400 transition">Reviews</a>
+      </nav>
+
+      <!-- Col 4: Action Buttons -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="#vip-order" class="px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-xs font-bold text-slate-200 border border-white/15 transition">
+          Cart (2)
+        </a>
+        <a href="#vip-order" class="px-4 py-2 rounded-xl bg-gradient-to-r from-cyan-400 to-blue-500 text-black text-xs font-extrabold hover:opacity-90 transition shadow-lg shadow-cyan-500/25">
+          VIP Access
+        </a>
+      </div>
+
+      <!-- Mobile/Tablet Toggle -->
+      <button id="menu-btn" aria-label="Open Menu" class="lg:hidden justify-self-end p-2 rounded-xl bg-white/5 border border-white/15 text-slate-200">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Grid -->
+    <nav id="mobile-menu" class="hidden lg:hidden px-6 pb-6 pt-3 bg-black/95 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm font-semibold">
+      <a href="#categories" class="py-2 px-3 rounded-lg hover:bg-white/5">Categories</a>
+      <a href="#trending" class="py-2 px-3 rounded-lg hover:bg-white/5">Trending Gear</a>
+      <a href="#flash-deals" class="py-2 px-3 rounded-lg hover:bg-white/5">Flash Deals</a>
+      <a href="#setup-bento" class="py-2 px-3 rounded-lg hover:bg-white/5">Desk Setups</a>
+      <a href="#reviews" class="py-2 px-3 rounded-lg hover:bg-white/5">Reviews</a>
+      <a href="#vip-order" class="sm:col-span-2 mt-1 py-2.5 text-center rounded-xl bg-gradient-to-r from-cyan-400 to-blue-500 text-black font-extrabold">Claim VIP Access</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== 3. HERO SECTION (12-Column Asymmetric Grid) ==================== -->
+    <section class="py-14 sm:py-20 lg:py-24 border-b border-white/10">
+      <div class="fluid-container grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Left 7 Columns -->
+        <div class="lg:col-span-7 space-y-6">
+          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-cyan-500/10 text-cyan-300 border border-cyan-500/30">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+            2026 Studio Hardware Collection
+          </span>
+
+          <h1 class="fluid-hero-title font-black tracking-tight text-white">
+            Upgrade your desk with <span class="bg-gradient-to-r from-cyan-400 via-blue-400 to-fuchsia-400 bg-clip-text text-transparent">precision-engineered</span> gear.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            Discover CNC-machined mechanical keyboards, 5K OLED studio displays, GaN charging hubs, and spatial audio monitors crafted for developers and creators.
+          </p>
+
+          <div class="flex flex-wrap gap-4 pt-2">
+            <a href="#trending" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyan-400 to-blue-600 text-black font-extrabold hover:opacity-95 transition shadow-lg shadow-cyan-500/25">
+              Shop New Releases
+            </a>
+            <a href="#setup-bento" class="px-7 py-3.5 rounded-xl bg-white/5 backdrop-blur-md text-white font-bold border border-white/15 hover:border-cyan-400/50 transition">
+              Explore Bundle Builder
+            </a>
+          </div>
+
+          <!-- Nested 3-Column Metrics -->
+          <div class="pt-6 border-t border-white/10 grid grid-cols-3 gap-4">
+            <div>
+              <p class="text-2xl sm:text-3xl font-black text-white">4.9★</p>
+              <p class="text-xs text-slate-400">18,500+ Verified Reviews</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-black text-cyan-400">24 Hr</p>
+              <p class="text-xs text-slate-400">Metro Express Dispatch</p>
+            </div>
+            <div>
+              <p class="text-2xl sm:text-3xl font-black text-fuchsia-400">3 Yr</p>
+              <p class="text-xs text-slate-400">Zero-Hassle Replacement</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 Columns: Glassmorphism 2x2 Product Showcase -->
+        <div class="lg:col-span-5 bg-white/[0.04] backdrop-blur-xl rounded-3xl p-6 border border-white/15 shadow-2xl space-y-4">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Creator Bundle #04</span>
+            <span class="px-2.5 py-1 text-xs font-extrabold rounded-full bg-fuchsia-500/20 text-fuchsia-300 border border-fuchsia-500/30">Save ₹6,500</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3.5">
+            <div class="p-4 rounded-2xl bg-black/60 border border-white/10 hover:border-cyan-400 transition">
+              <span class="text-2xl">⌨️</span>
+              <p class="text-sm font-bold text-white mt-2">KeyChronix Pro 75</p>
+              <p class="text-xs text-slate-400">Gasket Aluminum • Hall Effect</p>
+              <p class="text-sm font-extrabold text-cyan-400 mt-2">₹11,499</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-black/60 border border-white/10 hover:border-fuchsia-400 transition">
+              <span class="text-2xl">🎧</span>
+              <p class="text-sm font-bold text-white mt-2">AeroPulse ANC</p>
+              <p class="text-xs text-slate-400">Lossless LDAC • 60h Battery</p>
+              <p class="text-sm font-extrabold text-fuchsia-400 mt-2">₹14,999</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-black/60 border border-white/10 hover:border-amber-400 transition">
+              <span class="text-2xl">🖱️</span>
+              <p class="text-sm font-bold text-white mt-2">ViperLight 8K</p>
+              <p class="text-xs text-slate-400">49g Magnesium • 8000Hz</p>
+              <p class="text-sm font-extrabold text-amber-400 mt-2">₹7,299</p>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-black/60 border border-white/10 hover:border-emerald-400 transition">
+              <span class="text-2xl">⚡</span>
+              <p class="text-sm font-bold text-white mt-2">VoltDock 240W</p>
+              <p class="text-xs text-slate-400">6-Port GaN4 • Smart OLED</p>
+              <p class="text-sm font-extrabold text-emerald-400 mt-2">₹5,499</p>
+            </div>
+          </div>
+
+          <a href="#vip-order" class="block w-full py-3 rounded-xl bg-white text-black font-extrabold text-center text-sm hover:bg-cyan-300 transition">
+            Add Complete 4-Piece Kit — ₹32,799
+          </a>
+        </div>
+
+      </div>
+    </section>
+
